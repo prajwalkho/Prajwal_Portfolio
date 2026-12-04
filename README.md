@@ -11,9 +11,10 @@ I am a Bachelor of Computer Applications graduate with hands-on MERN stack inter
 
 ## Portfolio highlights
 
+- **Windows 12 Web OS** — [Live site](https://windows-12-web-os.ai.studio)
 - **Tonearm Music Player** — [Live site](https://tonearm.vercel.app/)
 - **HireMentor AI** — [Live site](https://hirementor-ai.vercel.app)
-- **Arogya Vahini Healthcare Platform** — [Live site](https://arogya-vahini-dun.vercel.app)
+- **Arogya Vahini Healthcare Platform** — [Live site](https://arogya-vahini.ai.studio/)
 - **Grandmaster Chess Game** — [Live site](https://grandmaster-chess-pro.vercel.app)
 - **MyTube Website Frontend** — [Live site](https://my-tube-lime.vercel.app/)
 - **Infinite Tic Tac Toe Pro** — [Live demo](https://infinite-tic-tac-toe-pro.netlify.app/)

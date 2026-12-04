@@ -657,6 +657,30 @@
       color: #f4fbf8;
     }
 
+    .project-card.windows-os {
+      border-color: transparent;
+      background: linear-gradient(145deg, #101a36 0%, #173b69 58%, #2677a9 100%);
+      color: #f4f8ff;
+    }
+
+    .project-card.windows-os .project-top h3,
+    .project-card.windows-os p,
+    .project-card.windows-os .tag,
+    .project-card.windows-os .project-links a {
+      color: #f4f8ff;
+    }
+
+    .project-card.windows-os .tag {
+      border-color: rgba(191, 219, 254, 0.24);
+      background: rgba(191, 219, 254, 0.12);
+    }
+
+    .project-card.windows-os .project-links a {
+      border-color: #bfdbfe;
+      background: #bfdbfe;
+      color: #102343;
+    }
+
     .project-card.tonearm .project-top h3,
     .project-card.tonearm p,
     .project-card.tonearm .tag,
@@ -741,6 +765,27 @@
       border: 1px solid rgba(255, 255, 255, 0.18);
       border-radius: 8px;
       background: rgba(12, 18, 32, 0.2);
+    }
+
+    .windows-os-preview {
+      background: linear-gradient(120deg, rgba(5, 15, 36, 0.72), rgba(40, 113, 174, 0.52));
+    }
+
+    .windows-mark {
+      width: 54px;
+      height: 54px;
+      flex: 0 0 auto;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 4px;
+      transform: perspective(90px) rotateY(-12deg);
+    }
+
+    .windows-mark i {
+      display: block;
+      border-radius: 2px;
+      background: linear-gradient(145deg, #d9f2ff, #55b8ff);
+      box-shadow: 0 4px 12px rgba(46, 157, 255, 0.22);
     }
 
     .preview-copy {
@@ -1671,7 +1716,7 @@
             </div>
             <div class="metrics" aria-label="Career highlights">
               <div class="metric">
-                <strong>7</strong>
+                <strong>8</strong>
                 <span>Featured projects</span>
               </div>
               <div class="metric">
@@ -1818,7 +1863,7 @@
       <section class="section" id="projects" aria-labelledby="projects-title">
         <div class="section-header">
           <h2 id="projects-title">Projects</h2>
-          <p>Selected work spanning AI music and career tools, healthcare operations, browser games, and responsive interfaces.</p>
+          <p>Selected work spanning AI tools, healthcare operations, browser games, desktop experiences, and responsive interfaces.</p>
         </div>
         <div class="filter-bar" aria-label="Project filters">
           <button class="filter-button active" type="button" data-filter="all">All</button>
@@ -1827,6 +1872,32 @@
           <button class="filter-button" type="button" data-filter="ai">AI</button>
         </div>
         <div class="projects-grid">
+          <article class="project-card windows-os" data-category="frontend">
+            <div class="project-top">
+              <h3>Windows 12 Web OS</h3>
+              <span class="project-year">2026</span>
+            </div>
+            <div class="project-preview windows-os-preview" aria-hidden="true">
+              <div class="preview-copy">
+                <span>Desktop experience in your browser</span>
+                <strong>Windows 12 Web OS</strong>
+                <small>A Windows-inspired web desktop</small>
+              </div>
+              <div class="windows-mark"><i></i><i></i><i></i><i></i></div>
+            </div>
+            <p>
+              A Windows-inspired web operating system experience, bringing a desktop-style interface into the browser.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Web OS</span>
+              <span class="tag">Desktop UI</span>
+              <span class="tag">Interactive Experience</span>
+            </div>
+            <div class="project-links">
+              <a href="https://windows-12-web-os.ai.studio" target="_blank" rel="noreferrer">Explore Windows 12 Web OS</a>
+            </div>
+          </article>
+
           <article class="project-card tonearm" data-category="frontend ai">
             <div class="project-top">
               <h3>Tonearm Music Player</h3>
@@ -1851,7 +1922,7 @@
               <span class="tag">Audio UI</span>
             </div>
             <div class="project-links">
-              <a href="https://tonearm.vercel.app/" target="_blank" rel="noreferrer">Explore Tonearm</a>
+              <a href="https://tonearm.vercel.app/" target="_blank" rel="noreferrer">Explore Tonearm Music Player</a>
             </div>
           </article>
 
@@ -1878,7 +1949,7 @@
               <span class="tag">Authentication</span>
             </div>
             <div class="project-links">
-              <a href="https://hirementor-ai.vercel.app" target="_blank" rel="noreferrer">Live Site</a>
+              <a href="https://hirementor-ai.vercel.app" target="_blank" rel="noreferrer">Explore HireMentor AI</a>
             </div>
           </article>
 
@@ -1906,7 +1977,7 @@
               <span class="tag">MongoDB</span>
             </div>
             <div class="project-links">
-              <a href="https://arogya-vahini-dun.vercel.app" target="_blank" rel="noreferrer">Live Site</a>
+              <a href="https://arogya-vahini.ai.studio/" target="_blank" rel="noreferrer">Explore Arogya Vahini Healthcare Platform</a>
             </div>
           </article>
 
@@ -1934,7 +2005,7 @@
               <span class="tag">Game Logic</span>
             </div>
             <div class="project-links">
-              <a href="https://grandmaster-chess-pro.vercel.app" target="_blank" rel="noreferrer">Live Site</a>
+              <a href="https://grandmaster-chess-pro.vercel.app" target="_blank" rel="noreferrer">Explore Grandmaster Chess Game</a>
             </div>
           </article>
 
@@ -1962,7 +2033,7 @@
               <span class="tag">Responsive Design</span>
             </div>
             <div class="project-links">
-              <a href="https://my-tube-lime.vercel.app/" target="_blank" rel="noreferrer">Live Site</a>
+              <a href="https://my-tube-lime.vercel.app/" target="_blank" rel="noreferrer">Explore MyTube Website Frontend</a>
             </div>
           </article>
 
@@ -1990,7 +2061,7 @@
               <span class="tag">Tic Tac Toe</span>
             </div>
             <div class="project-links">
-              <a href="https://infinite-tic-tac-toe-pro.netlify.app/" target="_blank" rel="noreferrer">Live Demo</a>
+              <a href="https://infinite-tic-tac-toe-pro.netlify.app/" target="_blank" rel="noreferrer">Explore Infinite Tic Tac Toe Pro</a>
             </div>
           </article>
 
@@ -2017,7 +2088,7 @@
               <span class="tag">Mini Games</span>
             </div>
             <div class="project-links">
-              <a href="https://mini-game-hub-zeta.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
+              <a href="https://mini-game-hub-zeta.vercel.app/" target="_blank" rel="noreferrer">Explore Mini Game Hub</a>
             </div>
           </article>
         </div>
