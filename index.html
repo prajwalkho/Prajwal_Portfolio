@@ -7,6 +7,7 @@
   <meta name="description" content="Prajwal Khot is a software developer and BCA graduate building responsive full-stack apps with React, Node.js, MongoDB, REST APIs, and Generative AI.">
   <link rel="canonical" href="https://prajwal-portfolio-umber.vercel.app/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Prajwal Khot Portfolio">
   <meta property="og:url" content="https://prajwal-portfolio-umber.vercel.app/">
   <meta property="og:title" content="Prajwal Khot | Software Developer Portfolio">
   <meta property="og:description" content="Prajwal Khot is a software developer and BCA graduate building responsive full-stack apps with React, Node.js, MongoDB, REST APIs, and Generative AI.">
@@ -21,6 +22,42 @@
   <meta name="twitter:image" content="https://prajwal-portfolio-umber.vercel.app/prajwal-khot-logo.jpg">
   <meta name="twitter:image:alt" content="Prajwal Khot, software developer">
   <meta name="google-site-verification" content="xDKO2tZvCVKyTsMQ-JSOjo90Sbiqyqr7x0LG1O6esJQ">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://prajwal-portfolio-umber.vercel.app/#prajwal-khot",
+        "name": "Prajwal Khot",
+        "url": "https://prajwal-portfolio-umber.vercel.app/",
+        "image": "https://prajwal-portfolio-umber.vercel.app/prajwal-khot-logo.jpg",
+        "jobTitle": "Software Developer",
+        "description": "Software developer and BCA graduate building responsive full-stack apps with React, Node.js, MongoDB, REST APIs, and Generative AI.",
+        "sameAs": [
+          "https://www.linkedin.com/in/prajwal-p-khot",
+          "https://github.com/prajwalkho"
+        ],
+        "knowsAbout": ["React.js", "Node.js", "Express.js", "MongoDB", "REST APIs", "Generative AI"]
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://prajwal-portfolio-umber.vercel.app/#profile",
+        "url": "https://prajwal-portfolio-umber.vercel.app/",
+        "name": "Prajwal Khot | Software Developer Portfolio",
+        "mainEntity": {"@id": "https://prajwal-portfolio-umber.vercel.app/#prajwal-khot"}
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://prajwal-portfolio-umber.vercel.app/#website",
+        "url": "https://prajwal-portfolio-umber.vercel.app/",
+        "name": "Prajwal Khot | Software Developer Portfolio",
+        "inLanguage": "en",
+        "publisher": {"@id": "https://prajwal-portfolio-umber.vercel.app/#prajwal-khot"}
+      }
+    ]
+  }
+  </script>
   <link rel="icon" href="favicon.ico?v=2" sizes="16x16 32x32 48x48 64x64" type="image/x-icon">
   <link rel="icon" href="favicon.png?v=2" sizes="96x96" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" sizes="180x180">
@@ -62,6 +99,13 @@
     a {
       color: inherit;
       text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid var(--navy);
+      outline-offset: 3px;
+      box-shadow: 0 0 0 5px #fff;
     }
 
     button,
@@ -1675,6 +1719,21 @@
         display: block;
       }
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
   </style>
 </head>
 <body>
@@ -1683,7 +1742,7 @@
       <div class="topbar-inner">
         <a class="brand" href="#home" aria-label="Prajwal Khot home">
           <span class="brand-mark">
-            <img src="prajwal-khot-logo.jpg" alt="Prajwal Khot logo" />
+            <img src="favicon.png?v=2" width="96" height="96" alt="Prajwal Khot logo" />
           </span>
           <span>
             <strong>Prajwal Khot</strong>

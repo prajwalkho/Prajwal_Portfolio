@@ -56,10 +56,7 @@ You can open `index.html` directly in a modern browser. To preview it through a 
 | `robots.txt`, `sitemap.xml` | Search crawler rules and the canonical homepage URL |
 | `googlefe7aba5f043ff1df.html` | Google Search Console ownership verification file |
 | `README.md` | Project overview and local preview instructions |
-| `certificates/` | PDF certificates for Data Analytics, MERN Full Stack, and Generative AI |
-| `Prajwal_Khot_Resume (3).pdf` | Resume PDF |
-
-The resume and certificates are also linked from the portfolio. The resume button currently opens a hosted Google Drive copy; certificate buttons open their hosted copies.
+The resume and certificates are linked from the portfolio as hosted Google Drive copies; local copies are not included in this repository.
 
 ## Updating the portfolio
 
