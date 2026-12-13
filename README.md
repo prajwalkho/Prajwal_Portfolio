@@ -51,6 +51,8 @@ You can open `index.html` directly in a modern browser. To preview it through a 
 | Path | Description |
 | --- | --- |
 | `index.html` | Portfolio page, including its styles and interactive behavior |
+| `prajwal-khot-logo.jpg` | Full-size portfolio header logo |
+| `favicon.ico`, `favicon.png`, `apple-touch-icon.png` | Browser and Apple touch icons |
 | `README.md` | Project overview and local preview instructions |
 | `certificates/` | PDF certificates for Data Analytics, MERN Full Stack, and Generative AI |
 | `Prajwal_Khot_Resume (3).pdf` | Resume PDF |
